@@ -1,0 +1,35 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon_weather/baoxue.png</file>
+        <file>icon_weather/baoyu.png</file>
+        <file>icon_weather/baoyuzhuanqing.png</file>
+        <file>icon_weather/dayuzhuanqing.png</file>
+        <file>icon_weather/duoyun.png</file>
+        <file>icon_weather/duoyunzhuanqing.png</file>
+        <file>icon_weather/fengxiangbiao-.png</file>
+        <file>icon_weather/fuchen.png</file>
+        <file>icon_weather/huabanfuben.png</file>
+        <file>icon_weather/icon-test.png</file>
+        <file>icon_weather/leizhenyu.png</file>
+        <file>icon_weather/qingtian.png</file>
+        <file>icon_weather/shandian.png</file>
+        <file>icon_weather/shaoyun.png</file>
+        <file>icon_weather/tedaleizhenyu.png</file>
+        <file>icon_weather/tedayangsha.png</file>
+        <file>icon_weather/tianqiicon_fuchen.png</file>
+        <file>icon_weather/wanjianduoyun.png</file>
+        <file>icon_weather/wanjianduoyunzhuanqing.png</file>
+        <file>icon_weather/wanjianqingtian.png</file>
+        <file>icon_weather/wanjianshaoyun.png</file>
+        <file>icon_weather/wenduji-.png</file>
+        <file>icon_weather/wu.png</file>
+        <file>icon_weather/xiaoyu.png</file>
+        <file>icon_weather/yangsha.png</file>
+        <file>icon_weather/yintian.png</file>
+        <file>icon_weather/yujiaxue.png</file>
+        <file>icon_weather/zhenyu.png</file>
+        <file>icon_weather/zhongxue.png</file>
+        <file>icon_weather/search.png</file>
+        <file>icon_weather/round_close.png</file>
+    </qresource>
+</RCC>
